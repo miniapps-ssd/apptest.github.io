@@ -1,0 +1,68 @@
+html {background-image: none; background-color: #008020;}
+#imGroup_1 { float: left; }
+#imGroup_2 > div { float: left; }
+#imCell_1 { display: block; position: relative; overflow: hidden; }
+#imCellStyle_1 { position: relative; box-sizing: border-box; text-align: center; z-index: 2;}
+#imCellStyleGraphics_1 { position: absolute; top: 3px; bottom: 3px; background-color: transparent; }
+#imObjectImage_01 { width: 100%; vertical-align: top; max-width: 479px; }
+#imContentContainer { position: relative; }
+#imContentGraphics { position: absolute; top: 0; bottom: 0; left: 0; right: 0; margin: 0 auto; }
+.imPageRow { position: relative; clear: both; overflow: hidden; zoom: 1; float: left; width: 100%; }
+.imHGroup:after, .imUGroup:after, .imVGroup:after { content: ""; display: table; clear: both; }
+@media (min-width: 960px) {
+	#imContentGraphics { width: 960px; padding: 0 0px 0 0px; }
+	.imContentDataContainer { width: 960px; margin: 0 auto; padding: 0 0px 0 0px; }
+	#imGroup_1 { width: 100%; }
+	#imGroup_2 { width: 960px; }
+	#imGroup_3 { width: 320px; height: 286px; }
+	#imCell_1 { width: 320px; min-height: 280px;  padding-top: 3px; padding-bottom: 3px; padding-left: 0px; padding-right: 0px; }
+	#imCellStyle_1 { width: 320px; min-height: 280px; padding: 3px 0px 3px 0px; border-top: 0; border-bottom: 0; border-left: 0; border-right: 0; }
+	#imCellStyleGraphics_1 { left: 0px; right: 0px; }
+	#imGroup_4 { width: 320px; height: 286px; }
+	#imGroup_5 { width: 960px; height: 0px; }
+	
+}
+
+@media  (max-width: 959px) and (min-width: 720px) {
+	#imContentGraphics { width: 720px; padding: 0 0px 0 0px; }
+	.imContentDataContainer { width: 720px; margin: 0 auto; padding: 0 0px 0 0px; }
+	#imGroup_1 { width: 100%; }
+	#imGroup_2 { width: 720px; }
+	#imGroup_3 { width: 240px; height: 218px; }
+	#imCell_1 { width: 240px; min-height: 212px;  padding-top: 3px; padding-bottom: 3px; padding-left: 0px; padding-right: 0px; }
+	#imCellStyle_1 { width: 240px; min-height: 212px; padding: 3px 0px 3px 0px; border-top: 0; border-bottom: 0; border-left: 0; border-right: 0; }
+	#imCellStyleGraphics_1 { left: 0px; right: 0px; }
+	#imGroup_4 { width: 240px; height: 218px; }
+	#imGroup_5 { width: 720px; height: 0px; }
+	
+}
+
+@media  (max-width: 719px) and (min-width: 480px) {
+	#imContentGraphics { width: 480px; padding: 0 0px 0 0px; }
+	.imContentDataContainer { width: 480px; margin: 0 auto; padding: 0 0px 0 0px; }
+	#imGroup_1 { width: 100%; }
+	#imGroup_2 { width: 480px; }
+	#imGroup_3 { width: 160px; height: 149px; }
+	#imCell_1 { width: 160px; min-height: 143px;  padding-top: 3px; padding-bottom: 3px; padding-left: 0px; padding-right: 0px; }
+	#imCellStyle_1 { width: 160px; min-height: 143px; padding: 3px 0px 3px 0px; border-top: 0; border-bottom: 0; border-left: 0; border-right: 0; }
+	#imCellStyleGraphics_1 { left: 0px; right: 0px; }
+	#imGroup_4 { width: 160px; height: 149px; }
+	#imGroup_5 { width: 480px; height: 0px; }
+	
+}
+
+@media  (max-width: 479px) {
+	#imContentGraphics { width: 100%; max-width: 960px; }
+	.imContentDataContainer { width: 100%; max-width: 960px; margin: 0 auto; }
+	#imGroup_1 { width: 100%; }
+	#imGroup_2 { width: 100%; clear: left; }
+	#imGroup_3 { display: none; clear: left; }
+	#imCell_1 { clear: left; }
+	#imCell_1 { width: 100%; min-height: 12px;  padding-top: 3px; padding-bottom: 3px; padding-left: 0px; padding-right: 0px; box-sizing: border-box; }
+	#imCellStyle_1 { width: 100%; min-height: 0px; padding: 3px 0px 3px 0px; }
+	#imCellStyleGraphics_1 { top: 3px; bottom: 3px; left: 0px; right: 0px; }
+	#imGroup_4 { display: none; clear: left; }
+	#imGroup_5 { display: none; clear: left; }
+	
+}
+
